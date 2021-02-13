@@ -12,4 +12,4 @@ moviecat requires a few database files from imdb in order to populate the movie 
 # Commands
 * [`print`](https://github.com/dylanagreen/moviecat/wiki/print) - Print your ranked movies.
 * [`find`](https://github.com/dylanagreen/moviecat/wiki/find) - Find a movie in the database.
-* `rank` - Rank a movie.
+* [`rank`](https://github.com/dylanagreen/moviecat/wiki/rank) - Rank a movie.
