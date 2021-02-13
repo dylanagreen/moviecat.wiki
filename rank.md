@@ -1,0 +1,2 @@
+# Details
+The `rank [movie]` command will begin the ranking procedure on the movie you pass in. If there is an ambiguity the `rank` command will run the [`find`](https://github.com/dylanagreen/moviecat/wiki/find) procedure in order to narrow down the movie selection, so familiarize yourself with that page just in case. 
