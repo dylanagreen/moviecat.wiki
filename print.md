@@ -1,3 +1,4 @@
+`print <year [year]> <director [director]> <writer [writer]> <top|bottom [num]>`
 # Details
 The `print` command will print your ranked movies. It accepts the same refinement parameters as `find`, that is:
 
@@ -10,6 +11,7 @@ as well as two additional refinements
 * `top [num]` - The command will print the top 10 movies in this category.
 * `bottom [num]` - The command will print the bottom 10 movies in this category.
 
+You can only pass one of either top or bottom. Note also that these refinements are accepted as part of the command line input and not in a separate interface. 
 # Example Operation
 These refinements can be chained together. These are some `print` examples and what they print.
 * `print top 10` - Print your top ten ranked movies.
