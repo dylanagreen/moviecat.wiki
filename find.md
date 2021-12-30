@@ -1,5 +1,6 @@
+`find [movie name]`
 # Details
-The `find` command will find a movie given the name you pass in. It will search for the movie by comparing the name to the ones in its database. It will not correct for spelling errors, but if you pass a partial title it will return all titles that contain the substring you passed in.
+The `find` command will find a movie given the name you pass in. It will search for the movie by comparing the name to the ones in its database. It will not correct for spelling errors, but if you pass a partial title it will return all titles that contain the substring you passed in. The movie name is also case insensitive. 
 
 After passing the name of the movie you are provided the option of refining your search by the given options.
 
